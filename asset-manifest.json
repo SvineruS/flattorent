@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/flattorent/static/css/main.f0c64c66.css",
-    "main.js": "/flattorent/static/js/main.a0972ef4.js",
+    "main.js": "/flattorent/static/js/main.a493a196.js",
     "index.html": "/flattorent/index.html",
     "main.f0c64c66.css.map": "/flattorent/static/css/main.f0c64c66.css.map",
-    "main.a0972ef4.js.map": "/flattorent/static/js/main.a0972ef4.js.map"
+    "main.a493a196.js.map": "/flattorent/static/js/main.a493a196.js.map"
   },
   "entrypoints": [
     "static/css/main.f0c64c66.css",
-    "static/js/main.a0972ef4.js"
+    "static/js/main.a493a196.js"
   ]
 }
